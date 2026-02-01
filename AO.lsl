@@ -93,7 +93,8 @@ state paused
     {
         llOwnerSay("AO is OFF!");
         llSetColor(RED, ALL_SIDES);
-        llResetAnimationOverride("ALL"); 
+        llResetAnimationOverride("ALL");
+        llSetTimerEvent(0.0); // stop the timer
     }   
     touch_start(integer num_detected)
     {
